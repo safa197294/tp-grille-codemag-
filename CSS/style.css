@@ -1,0 +1,14 @@
+.visuel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: bold;
+  background-color: #1d3557;
+}
+.visuel-grand { min-height: 280px; }
+.vert   { background-color: #15803d; }
+.orange { background-color: #b45309; }
+.violet { background-color: #6d28d9; }
