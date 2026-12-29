@@ -1,0 +1,18 @@
+.bloc {
+  background-color: #e8f9fd;
+  border: 2px solid #0891b2;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+.regle .bloc {
+  background-color: #1d3557;
+  border-color: #1d3557;
+  color: #ffffff;
+  padding: 2px;
+}
+.haute {
+  min-height: 180px;
+  background-color: #f1f5f9;
+}
